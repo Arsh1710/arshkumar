@@ -345,6 +345,47 @@ nav .links a:hover{ color:var(--marquee); }
 .stat .num{ font-family:'Anton', sans-serif; font-size:34px; color:var(--marquee); display:block; }
 .stat .lbl{ font-size:11px; color:var(--chalk); text-transform:uppercase; letter-spacing:0.08em; }
 
+/* ---------- work experience ---------- */
+.work-list{ display:flex; flex-direction:column; gap:20px; }
+.work-card{
+  display:grid;
+  grid-template-columns:88px 1fr;
+  gap:26px;
+  padding:28px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--ink-2);
+  align-items:start;
+  transition:border-color 0.2s ease, transform 0.18s ease;
+}
+.work-card:hover{ border-color:var(--marquee); transform:translateY(-3px); }
+.work-logo{
+  width:88px; height:88px;
+  border-radius:6px;
+  overflow:hidden;
+  background:var(--ink);
+  border:1px solid var(--line);
+  display:flex; align-items:center; justify-content:center;
+}
+.work-logo img{ width:100%; height:100%; object-fit:cover; display:block; }
+.work-top{
+  display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px;
+  margin-bottom:6px;
+}
+.work-role{ font-family:'Work Sans', sans-serif; font-weight:600; font-size:17px; color:var(--bone); }
+.work-role span{ color:var(--marquee); }
+.work-duration{
+  font-family:'Space Mono', monospace; font-size:11.5px; letter-spacing:0.06em;
+  color:var(--chalk); text-transform:uppercase; white-space:nowrap;
+}
+.work-company{ font-family:'Space Mono', monospace; font-size:12.5px; color:var(--velvet); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:12px; }
+.work-desc{ color:var(--chalk); font-size:13.5px; line-height:1.75; max-width:640px; }
+.work-desc li{ margin-left:18px; margin-bottom:6px; }
+@media (max-width:600px){
+  .work-card{ grid-template-columns:1fr; }
+  .work-logo{ width:64px; height:64px; }
+}
+
 /* ---------- credits (leadership) ---------- */
 .credits-list{ }
 .credit-row{
@@ -408,6 +449,7 @@ footer{
 <nav>
   <div class="name display">A.K.</div>
   <div class="links">
+    <a href="#work">Work Ex</a>
     <a href="#film">Film</a>
     <a href="#reels">Reels</a>
     <a href="#standup">Standup</a>
@@ -452,6 +494,36 @@ footer{
         <h3>The Pitch</h3>
         <p>Most writers can describe a joke. Fewer can build one, test it live, and watch 1,500 strangers decide in real time if it works.</p>
         <p style="margin-top:14px;">That's the difference this portfolio is here to show — not just words on a page, but writing that's already been on a stage, on a screen, and in front of an audience that didn't have to laugh.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- WORK EXPERIENCE -->
+<section id="work">
+  <div class="wrap">
+    <div class="scene-heading">CALL SHEET</div>
+    <div class="section-head">
+      <h2 class="display section-title">Work Experience</h2>
+      <p class="sub">On the job, writing for a brand instead of a back row.</p>
+    </div>
+    <div class="work-list">
+      <div class="work-card">
+        <div class="work-logo"><img src="data:image/jpeg;base64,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" alt="Kreativ St logo"></div>
+        <div class="work-info">
+          <div class="work-top">
+            <div class="work-role">Copywriter Intern — <span>Kreativ St</span></div>
+            <div class="work-duration">2026 — Present</div>
+          </div>
+          <div class="work-company">Marketing &amp; Branding Agency</div>
+          <ul class="work-desc">
+            <li>Writing copy across campaigns, social content, and brand messaging for client accounts.</li>
+            <li>Applying scriptwriting instincts — tone, timing, and hook — to short-form and ad copy.</li>
+            <li>Collaborating with the creative team to shape concepts from brief to final line.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
